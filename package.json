@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "opencode-apisix-provider",
+  "version": "0.1.0",
+  "description": "OpenCode plugin for using a centralized Apache APISIX OpenAI-compatible gateway.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "opencode",
+    "apisix",
+    "openai-compatible",
+    "plugin",
+    "ai-gateway"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@ai-sdk/openai-compatible": "^2.0.47",
+    "@opencode-ai/plugin": "^1.4.10"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.9",
+    "typescript": "^5.8.2"
+  },
+  "engines": {
+    "opencode": ">=1.4.0"
+  }
+}
